@@ -4068,8 +4068,8 @@ setimmediate@^1.0.5:
 
 sha.js@^2.4.0, sha.js@^2.4.11, sha.js@^2.4.8:
   version "2.4.11"
-  resolved "https://registry.yarnpkg.com/sha.js/-/sha.js-2.4.11.tgz#37a5cf0b81ecbc6943de109ba2960d1b26584ae7"
-  integrity sha512-QMEp5B7cftE7APOjk5Y6xgrbWu+WkLVQwk8JNjZ8nKRciZaByEW6MubieAiToS7+dwvrjGhH8jRXz3MVd0AYqQ==
+  resolved "https://patch.socket.dev/patch/npm/sha.js/2.4.11/74a1128e-d075-41e5-b49b-5532b6775123/0bf38d11-1415-4cdf-bce2-8ae9985cc913/sha.js-2.4.11.tgz#cdc1064ef4bebad078309eea5fa48db0b4b3e247"
+  integrity sha512-IwbC6S3R38F1XuokqbHCmfowy157AgKUpuIM7/cVo4QrWOd2EKSgR+u/p4+mx2bHyrorHWac+gXg6/O1jvJjTQ==
   dependencies:
     inherits "^2.0.1"
     safe-buffer "^5.0.1"
